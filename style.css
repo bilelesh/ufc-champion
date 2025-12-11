@@ -1,0 +1,93 @@
+/* Police et reset */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #ffffff; /* fond blanc */
+    color: #111111; /* texte sombre */
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: #222222; /* header sombre pour contraste */
+    color: #ffffff;       /* texte blanc */
+    padding: 60px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 10px;
+    font-size: 3em;
+}
+
+header p {
+    font-size: 1.2em;
+    opacity: 0.8;
+}
+
+/* Sections */
+section.division {
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+section h2 {
+    font-size: 2.5em;
+    color: #111111;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Cartes de champions */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    background: #ffffff; /* fond blanc */
+    border-radius: 12px;
+    overflow: hidden;
+    max-width: 250px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+    border: 1px solid #ddd; /* légère bordure grise */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15); /* ombre sous la carte */
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-bottom: 1px solid #ddd;
+}
+
+.card h3 {
+    margin: 15px 0 10px;
+    color: #111111;
+}
+
+.card p {
+    padding: 0 15px 20px;
+    font-size: 0.95em;
+    color: #333333;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.2); /* ombre plus prononcée au hover */
+    background: #f5f5f5; /* léger gris au hover */
+}
+
+/* Footer */
+footer {
+    background: #444444; /* footer sombre */
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+}
+
